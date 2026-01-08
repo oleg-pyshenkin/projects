@@ -47,7 +47,7 @@ class TestPosts:
     def test_structure(self, base_url):
         response = requests.get(f"{base_url}/posts/1")
         data = response.json()
-        # Проверяем наличие обязательных полей
+        
         required_keys = ['userId', 'id', 'title', 'body']
         assert all(key in data for key in required_keys)
 
